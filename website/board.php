@@ -42,7 +42,7 @@
 		</tr>
 		<tr>
 			<td>Vice President</td>
-			<td>Marc Cardullo</td>
+			<td>&nbsp;</td>
 			<td><a href="mailto:vpresident@baldeagleflyingclub.org">vpresident@baldeagleflyingclub.org</a></td>
 			<td>2025-2026</td>
 		</tr>
