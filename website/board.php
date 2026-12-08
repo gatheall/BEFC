@@ -109,6 +109,11 @@
 			<td><a href="mailto:membership@baldeagleflyingclub.org">membership@baldeagleflyingclub.org</a></td>
 		</tr>
 		<tr>
+			<td>Safety Officer</td>
+			<td>David McKay</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
 			<td>Webmaster</td>
 			<td>&nbsp;</td>
 			<td><a href="mailto:website@baldeagleflyingclub.org">website@baldeagleflyingclub.org</a></td>
